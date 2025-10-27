@@ -1,0 +1,5 @@
+{
+  "name": "TruthCheck AI",
+  "description": "An AI-powered platform to detect and classify fake news. Users can input news headlines or articles to receive an instant prediction of their authenticity, enhancing media literacy and combating misinformation.",
+  "requestFramePermissions": []
+}
